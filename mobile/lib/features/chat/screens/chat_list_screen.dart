@@ -59,7 +59,7 @@ class _ChatListScreenState extends State<ChatListScreen> {
                       final conv = _conversations[index];
                       return ListTile(
                         leading: CircleAvatar(
-                          backgroundColor: AppTheme.primaryColor.withOpacity(0.1),
+                          backgroundColor: AppTheme.primaryColor.withValues(alpha: 0.1),
                           child: const Icon(Icons.person, color: AppTheme.primaryColor),
                         ),
                         title: Text(conv['participants']?[0]?['name'] ?? 'User'),
