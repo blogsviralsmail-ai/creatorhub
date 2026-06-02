@@ -1,6 +1,8 @@
-# KolabX - Influencer Marketing Platform
+# CreatorHub - Influencer Marketing Platform
 
 **KKHS MEDIA Private Limited**
+
+> Connect brands with content creators for paid and barter collaborations
 
 A complete influencer marketing platform connecting brands with content creators for paid and barter collaborations.
 

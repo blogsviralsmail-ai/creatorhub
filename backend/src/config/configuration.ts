@@ -1,11 +1,11 @@
 export default () => ({
   app: {
-    name: process.env.APP_NAME || 'KolabX',
+    name: process.env.APP_NAME || 'CreatorHub',
     port: parseInt(process.env.PORT || '3000', 10),
     env: process.env.NODE_ENV || 'development',
   },
   database: {
-    uri: process.env.MONGODB_URI || 'mongodb://localhost:27017/kolabx',
+    uri: process.env.MONGODB_URI || 'mongodb://localhost:27017/creatorhub',
   },
   jwt: {
     secret: process.env.JWT_SECRET || 'default-secret-change-me',
